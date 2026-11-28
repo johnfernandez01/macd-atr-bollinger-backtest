@@ -1,0 +1,3 @@
+Signal avg trade return: 1.4564%
+Random-entry baseline (300 runs, same tickers and hold lengths): mean 1.3568%, 5th-95th pct 0.5642% to 2.1398%
+Signal beats 60% of random runs
